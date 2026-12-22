@@ -1,0 +1,33 @@
+{
+  "username": "anshsri7056-creator",
+  "name": "ASHISH",
+  "role": "Developer",
+  "location": "Bhopal, India",
+  "photo": "photo.jpg",
+  "photoCrop": null,
+  "backgroundTolerance": 48,
+  "about": [
+    { "message": "Currently working on an app development project", "date": "today" },
+    { "message": "Practising data structures and algorithms", "date": "this week" },
+    { "message": "Started my coding journey", "date": "2026" }
+  ],
+  "stack": ["Java", "Python", "C++", "JavaScript", "React", "Tailwind", "Postgres", "Vercel", "CSS", "HTML", "Next.js", "Node.js"],
+  "projects": [
+    { "repo": "GESTURE-CONTROL", "title": "Gesture Control", "description": "Control Google Slides hands-free with hand gestures.", "language": "Python", "tags": ["OpenCV", "MediaPipe", "PyAutoGUI"] },
+    { "repo": "AI-Attendance-system", "title": "AI Attendance System", "description": "Recognises faces and marks attendance automatically.", "language": "Python", "tags": ["OpenCV", "Face recognition", "AI"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/anshsri7056-creator", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ashish-srivastava-59b326347/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:anshsri7056@gmail.com", "icon": "gmail" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "dim": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F7C6BF", "#F3A89F", "#F08A80", "#E94F4D", "#E1141A", "#BE0F15", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "dim": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#3D0D10", "#5A0D12", "#7A1015", "#9A1218", "#E1141A", "#F0373C", "#FF5A5E"] }
+  }
+}
